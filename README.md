@@ -63,8 +63,9 @@ git clone https://github.com/KAMRAN16-byte/Captain-Treasure-Android-Game
 3. Sync Gradle and run the application on an emulator or physical Android device.
 
 ## 📸 Demo Video
+https://github.com/user-attachments/assets/084bd6cb-2072-4366-b08d-6dfe02148852
 
-https://github.com/KAMRAN16-byte/Captain-Treasure-Android-Game/blob/main/Demo/Sequence-01.mp4
+
 
 ## 👨‍💻 Author
 
