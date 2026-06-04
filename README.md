@@ -64,7 +64,7 @@ git clone https://github.com/KAMRAN16-byte/Captain-Treasure-Android-Game
 
 ## 📸 Demo Video
 
-https://github.com/KAMRAN16-byte/Captain-Treasure-Android-Game/Demo/Sequence-01.mp4
+https://github.com/KAMRAN16-byte/Captain-Treasure-Android-Game/blob/main/Demo/Sequence-01.mp4
 
 ## 👨‍💻 Author
 
